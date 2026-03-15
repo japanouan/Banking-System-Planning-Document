@@ -1,0 +1,683 @@
+
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+
+body {
+    font-family: Arial;
+    background:#f5f5f5;
+    padding:40px;
+}
+
+.chat {
+    max-width:900px;
+    margin:auto;
+}
+
+.message {
+    margin-bottom:25px;
+}
+
+.label {
+    font-size:13px;
+    color:#777;
+    margin-bottom:5px;
+}
+
+.bubble {
+    padding:15px;
+    border-radius:10px;
+}
+
+.user .bubble {
+    background:#d9f2ff;
+}
+
+.assistant .bubble {
+    background:white;
+    border:1px solid #ddd;
+}
+
+pre {
+    background:#1e1e1e;
+    color:#eee;
+    padding:12px;
+    border-radius:6px;
+    overflow:auto;
+}
+
+code {
+    font-family: monospace;
+}
+
+</style>
+</head>
+
+<body>
+<div class="chat">
+
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## วางแผน Banking System Project 🏦</p></div>
+    </div>
+    
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## แผน Banking System Project 🏦</p>
+<p>เป้าหมายชัดเจนดีครับ ขอแนะนำแบบตรงๆ ก่อนเลย</p>
+<blockquote>
+<p>⚠️ <strong>1 เดือน + Microservices + Security แบบเต็มรูปแบบ = ทำไม่ทันแน่นอนครับ</strong>
+แต่มีทางออกที่ดีกว่า คือทำให้ "ดูเหมือน production-grade" โดยไม่ต้องทำทุกอย่างจริงๆ</p>
+</blockquote>
+<hr />
+<h2>แนวทางที่แนะนำ: "Modular Monolith ที่ออกแบบแบบ Microservices"</h2>
+<p>เขียน Spring Boot แบบแยก module ชัดเจน ซึ่งในอนาคตแตกเป็น service จริงได้ ใน Portfolio บอกได้ว่า "designed with microservices architecture in mind" ซึ่งจริงและ honest ครับ</p>
+<hr />
+<h2>ขอบเขต Features (1 เดือน)</h2>
+<h3>🔐 Auth &amp; Security Module</h3>
+<ul>
+<li>JWT Authentication + Refresh Token</li>
+<li>Role-based Access Control (ADMIN / CUSTOMER)</li>
+<li>Spring Security config</li>
+<li>Password hashing (BCrypt)</li>
+</ul>
+<h3>👤 User / Account Module</h3>
+<ul>
+<li>Register / Login</li>
+<li>ดู profile, แก้ข้อมูล</li>
+<li>เปิดบัญชี (Savings / Current)</li>
+<li>ดู account balance</li>
+</ul>
+<h3>💸 Transaction Module</h3>
+<ul>
+<li>โอนเงินระหว่างบัญชี</li>
+<li>ฝาก / ถอน</li>
+<li>Transaction history + filter</li>
+<li>ป้องกัน race condition ด้วย <code>@Transactional</code></li>
+</ul>
+<h3>📊 Dashboard (React)</h3>
+<ul>
+<li>Overview: balance, recent transactions</li>
+<li>Transaction history table + pagination</li>
+<li>Transfer form with validation</li>
+<li>Admin view: ดู users ทั้งหมด</li>
+</ul>
+<hr />
+<h2>Tech Stack ที่จะได้ใส่ใน Resume</h2>
+<table>
+<thead>
+<tr>
+<th>ฝั่ง</th>
+<th>เทคโนโลยี</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backend</td>
+<td>Spring Boot 3, Spring Security, JPA/Hibernate</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>JWT, BCrypt, RBAC</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>PostgreSQL</td>
+</tr>
+<tr>
+<td>Frontend</td>
+<td>React, Axios, React Router, TanStack Query</td>
+</tr>
+<tr>
+<td>UI</td>
+<td>Tailwind CSS หรือ shadcn/ui</td>
+</tr>
+<tr>
+<td>Tools</td>
+<td>Docker Compose, Swagger/OpenAPI, Git</td>
+</tr>
+</tbody>
+</table></div>
+    </div>
+    
+    <div class="message user">
+        <div class="label">You</div>
+        <div class="bubble"><p>อันนี้เป็นโปรเจคทำ 3 คนนะช่วยวางแผนเพิ่มเติมที</p></div>
+    </div>
+    
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## แผนสำหรับทีม 3 คน 👥</p>
+<p>ดีมากเลยครับ 3 คนใน 1 เดือนทำได้เยอะขึ้นเยอะ ขอถามเพิ่มอีกนิดนึงก่อนครับ</p>
+<p>ตอบก่อนนะครับ จะได้วางแผนแบ่งงานและ timeline ให้เหมาะกับทีมได้เลยครับ 🙂</p></div>
+    </div>
+    
+    <div class="message user">
+        <div class="label">You</div>
+        <div class="bubble"><p>Q: ทีมแบ่งสายงานกันยังไง?
+A: ยังไม่ได้แบ่ง</p>
+<p>Q: ระดับ experience ของทีมโดยรวม?
+A: เคยทำ Spring Boot มาบ้างแล้ว and เคยใช้ Docker มาบ้างแล้ว</p>
+<p>Q: วางแผนจะ deploy จริงไหม?
+A: ใช่ อยากให้มี live URL</p></div>
+    </div>
+    
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## Features ที่ทำได้ใน 1 เดือน (3 คน)</p>
+<p>เพิ่มจากแผนเดิมได้อีกครับ</p>
+<p><strong>Core (ต้องมี)</strong>
+- Auth: JWT + Refresh Token + RBAC (ADMIN/CUSTOMER)
+- Account: เปิดบัญชี, ดู balance, หลายบัญชีต่อ 1 user
+- Transaction: โอน, ฝาก, ถอน, history + filter + pagination
+- Admin panel: จัดการ user, ดู transaction ทั้งระบบ</p>
+<p><strong>Nice-to-have (ถ้าเวลาพอ)</strong>
+- Email notification เมื่อมี transaction (Spring Mail)
+- Export transaction history เป็น PDF/CSV
+- Rate limiting (ป้องกัน brute force)</p>
+<hr /></div>
+    </div>
+    
+    <div class="message user">
+        <div class="label">You</div>
+        <div class="bubble"><p>แล้วถ้าทั้ง 3 คนจะเป็น full stack หมดหละ</p></div>
+    </div>
+    
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## ปรับแผนเป็น Fullstack ทั้งทีม 🔄</p>
+<p>แบบนี้ดีมากครับ ทุกคนได้ลงมือทำทั้ง Backend และ Frontend เต็มๆ ใส่ Resume ได้ว่า Fullstack Developer</p>
+<hr />
+<h2>แนวคิดการแบ่งงานแบบ Fullstack</h2>
+<p>แทนที่จะแบ่งตาม <strong>เทคโนโลยี</strong> ให้แบ่งตาม <strong>Feature/Module</strong> แทน แต่ละคนรับผิดชอบ 1 module ตั้งแต่ Database → API → UI เลยครับ</p>
+<hr />
+<h2>แบ่งงานตาม Module</h2>
+<table>
+<thead>
+<tr>
+<th>คนที่</th>
+<th>Module</th>
+<th>Backend</th>
+<th>Frontend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>คนที่ 1</strong></td>
+<td>Auth &amp; User</td>
+<td>JWT, Spring Security, User API</td>
+<td>Login, Register, Profile page</td>
+</tr>
+<tr>
+<td><strong>คนที่ 2</strong></td>
+<td>Account &amp; Dashboard</td>
+<td>Account API, Balance logic</td>
+<td>Dashboard, Account management UI</td>
+</tr>
+<tr>
+<td><strong>คนที่ 3</strong></td>
+<td>Transaction</td>
+<td>Transaction API, @Transactional</td>
+<td>Transfer form, History, Admin panel</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>แต่ละคนเป็นเจ้าของ module ตัวเอง ตั้งแต่ DB schema → API → UI → Test ครับ</p>
+</blockquote>
+<hr />
+<h2>สิ่งที่ต้องทำร่วมกัน (ห้ามแยกทำคนเดียว)</h2>
+<ul>
+<li><strong>DB Schema</strong> — ออกแบบด้วยกันทั้งทีมใน Week 1</li>
+<li><strong>API Contract</strong> — ตกลง endpoint, request/response format ก่อนเขียนโค้ด</li>
+<li><strong>Spring Boot project structure</strong> — ใครจะ setup ให้ทีม 1 คน แล้วที่เหลือ pull ไปต่อ</li>
+<li><strong>React project structure</strong> — เหมือนกัน setup ร่วมกัน ตกลง folder structure, shared components</li>
+</ul>
+<hr />
+<h2>ข้อควรระวังแบบ Fullstack ทั้งทีม</h2>
+<p><strong>ปัญหาที่เจอบ่อย</strong></p>
+<ul>
+<li><strong>Merge conflict สูง</strong> เพราะทุกคนแตะทั้ง backend และ frontend ต้องระวัง shared files เช่น <code>SecurityConfig.java</code>, <code>App.jsx</code>, <code>axios config</code></li>
+<li><strong>API ไม่ตรงกัน</strong> คนที่ 2 เรียก API ของคนที่ 1 แล้ว response format ต่างกัน → ตกลง contract ก่อนเสมอ</li>
+<li><strong>Blocked กัน</strong> ถ้า Auth ยังไม่เสร็จ คนอื่นทำ API ที่ต้อง login ไม่ได้ → คนที่ 1 ต้องทำก่อนใน Week 1</li>
+</ul>
+<p><strong>วิธีแก้</strong>
+- ใช้ <strong>Swagger/OpenAPI</strong> เป็น source of truth ของ API
+- ใช้ <strong>mock data / hardcode token</strong> ชั่วคราวระหว่างรอ API จริง
+- <strong>PR review ทุกครั้ง</strong> ก่อน merge เข้า develop</p>
+<hr />
+<h2>Timeline ปรับใหม่</h2>
+<h3>Week 1 — Foundation (สำคัญมาก)</h3>
+<pre><code>ทั้งทีม: ออกแบบ DB Schema + API Contract ร่วมกัน (1-2 วันแรก)
+คนที่ 1: Setup Spring Boot project + JWT Auth API + Login/Register UI
+คนที่ 2: Setup React project + Docker Compose + Account entity/repo
+คนที่ 3: Transaction entity/repo + Routing structure ใน React
+</code></pre>
+<h3>Week 2 — Core Features</h3>
+<pre><code>คนที่ 1: User profile API + Profile page UI
+คนที่ 2: Account API ครบ + Dashboard UI (เชื่อม Auth ของคนที่ 1)
+คนที่ 3: Transaction API + Transfer form UI
+</code></pre>
+<h3>Week 3 — Integration</h3>
+<pre><code>คนที่ 1: Security hardening + Admin user management UI
+คนที่ 2: Balance/Statement API + Account UI polish
+คนที่ 3: Transaction history UI + Admin transaction view
+</code></pre>
+<h3>Week 4 — Deploy &amp; Polish</h3>
+<pre><code>ทั้งทีม: Bug fix, validation, error handling
+คนที่ 1 หรือ 2: GitHub Actions + Deploy Railway + Vercel
+ทุกคน: README ของ module ตัวเอง + รวม docs
+</code></pre>
+<hr />
+<p>อยากให้ช่วยทำอะไรต่อดีครับ?</p>
+<ul>
+<li>📐 <strong>DB Schema</strong> — ออกแบบ table ทั้งหมด</li>
+<li>📋 <strong>API Contract</strong> — list endpoint ทุกตัวพร้อม request/response</li>
+<li>🗂️ <strong>Project structure</strong> — โครงสร้าง folder Spring Boot + React</li>
+<li>📝 <strong>README template</strong> — สำหรับ repo</li>
+</ul></div>
+    </div>
+    
+    <div class="message user">
+        <div class="label">You</div>
+        <div class="bubble"><p>Api contract ควรทำเป็น document หรืออะไรไหม ควรใช้ตัวช่วยอะไรดีไหม</p>
+<p>ช่วยคิด project structure หน่อย</p></div>
+    </div>
+    
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## API Contract &amp; Project Structure</p>
+<h3>API Contract ควรทำยังไง?</h3>
+<p>แนะนำใช้ <strong>Swagger/OpenAPI</strong> ครับ เพราะเขียนครั้งเดียวได้ทั้ง document + UI ทดสอบ API ในตัว และ Spring Boot มี library ที่ integrate ได้เลย</p>
+<p><strong>ที่ต้องเพิ่มใน <code>pom.xml</code></strong></p>
+<pre><code class="language-xml">&lt;dependency&gt;
+  &lt;groupId&gt;org.springdoc&lt;/groupId&gt;
+  &lt;artifactId&gt;springdoc-openapi-starter-webmvc-ui&lt;/artifactId&gt;
+  &lt;version&gt;2.3.0&lt;/version&gt;
+&lt;/dependency&gt;
+</code></pre>
+<p>เข้าดูได้ที่ <code>http://localhost:8080/swagger-ui.html</code> ครับ — ทีมเปิดหน้านี้แล้วเห็น API ทุกตัว ทดสอบได้เลยโดยไม่ต้องใช้ Postman</p>
+<hr />
+<h2>Project Structure</h2>
+<h3>Backend — Spring Boot</h3>
+<pre><code>banking-system-backend/
+├── src/main/java/com/banking/
+│   ├── BankingApplication.java
+│   │
+│   ├── config/                         # ตั้งค่าระบบ (ทำร่วมกัน)
+│   │   ├── SecurityConfig.java
+│   │   ├── JwtConfig.java
+│   │   └── CorsConfig.java
+│   │
+│   ├── common/                         # ของกลางที่ทุก module ใช้
+│   │   ├── exception/
+│   │   │   ├── GlobalExceptionHandler.java
+│   │   │   ├── ResourceNotFoundException.java
+│   │   │   └── InsufficientFundsException.java
+│   │   └── response/
+│   │       └── ApiResponse.java        # standard response wrapper
+│   │
+│   ├── auth/                           # คนที่ 1
+│   │   ├── AuthController.java
+│   │   ├── AuthService.java
+│   │   ├── dto/
+│   │   │   ├── LoginRequest.java
+│   │   │   ├── RegisterRequest.java
+│   │   │   └── AuthResponse.java
+│   │   └── jwt/
+│   │       ├── JwtUtil.java
+│   │       └── JwtAuthFilter.java
+│   │
+│   ├── user/                           # คนที่ 1
+│   │   ├── UserController.java
+│   │   ├── UserService.java
+│   │   ├── UserRepository.java
+│   │   ├── User.java                   # Entity
+│   │   └── dto/
+│   │       ├── UserResponse.java
+│   │       └── UpdateProfileRequest.java
+│   │
+│   ├── account/                        # คนที่ 2
+│   │   ├── AccountController.java
+│   │   ├── AccountService.java
+│   │   ├── AccountRepository.java
+│   │   ├── Account.java
+│   │   ├── AccountType.java            # Enum: SAVINGS, CURRENT
+│   │   └── dto/
+│   │       ├── AccountResponse.java
+│   │       └── CreateAccountRequest.java
+│   │
+│   └── transaction/                    # คนที่ 3
+│       ├── TransactionController.java
+│       ├── TransactionService.java
+│       ├── TransactionRepository.java
+│       ├── Transaction.java
+│       ├── TransactionType.java        # Enum: TRANSFER, DEPOSIT, WITHDRAWAL
+│       └── dto/
+│           ├── TransactionResponse.java
+│           ├── TransferRequest.java
+│           └── TransactionFilterRequest.java
+│
+├── src/main/resources/
+│   ├── application.yml
+│   └── application-prod.yml
+│
+└── pom.xml
+</code></pre>
+<hr />
+<h3>Frontend — React</h3>
+<pre><code>banking-system-frontend/
+├── public/
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    │
+    ├── api/                            # ทำร่วมกัน — axios instance + interceptor
+    │   ├── axios.js                    # base config, attach JWT token
+    │   ├── authApi.js                  # คนที่ 1
+    │   ├── accountApi.js               # คนที่ 2
+    │   └── transactionApi.js           # คนที่ 3
+    │
+    ├── store/                          # global state (Zustand แนะนำ)
+    │   ├── authStore.js                # user, token
+    │   └── accountStore.js
+    │
+    ├── components/                     # shared components (ทำร่วมกัน)
+    │   ├── ui/
+    │   │   ├── Button.jsx
+    │   │   ├── Input.jsx
+    │   │   ├── Card.jsx
+    │   │   └── Table.jsx
+    │   └── layout/
+    │       ├── Navbar.jsx
+    │       ├── Sidebar.jsx
+    │       └── ProtectedRoute.jsx
+    │
+    ├── features/                       # แต่ละคนรับผิดชอบ folder ตัวเอง
+    │   ├── auth/                       # คนที่ 1
+    │   │   ├── LoginPage.jsx
+    │   │   ├── RegisterPage.jsx
+    │   │   └── ProfilePage.jsx
+    │   │
+    │   ├── account/                    # คนที่ 2
+    │   │   ├── DashboardPage.jsx
+    │   │   ├── AccountListPage.jsx
+    │   │   └── AccountDetailPage.jsx
+    │   │
+    │   └── transaction/                # คนที่ 3
+    │       ├── TransferPage.jsx
+    │       ├── HistoryPage.jsx
+    │       └── AdminTransactionPage.jsx
+    │
+    └── routes/
+        └── index.jsx                   # routing ทั้งหมด
+</code></pre>
+<hr />
+<h3>สรุป Shared Files ที่ต้องระวัง Conflict</h3>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>เจ้าของ</th>
+<th>คนอื่นทำได้ไหม</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SecurityConfig.java</code></td>
+<td>คนที่ 1</td>
+<td>PR เท่านั้น</td>
+</tr>
+<tr>
+<td><code>axios.js</code></td>
+<td>ตกลงกัน</td>
+<td>PR เท่านั้น</td>
+</tr>
+<tr>
+<td><code>App.jsx</code> / <code>routes/index.jsx</code></td>
+<td>ตกลงกัน</td>
+<td>PR เท่านั้น</td>
+</tr>
+<tr>
+<td><code>GlobalExceptionHandler.java</code></td>
+<td>ใครก็ได้</td>
+<td>PR เท่านั้น</td>
+</tr>
+<tr>
+<td><code>application.yml</code></td>
+<td>คนที่ 2 (DevOps)</td>
+<td>PR เท่านั้น</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>อยากให้ช่วยทำต่อไหมครับ?</p>
+<ul>
+<li>🗄️ <strong>DB Schema</strong> — ออกแบบ table + relationship</li>
+<li>📋 <strong>API Endpoint List</strong> — รายการ endpoint ทุกตัวพร้อม method/path</li>
+<li>⚙️ <strong><code>application.yml</code></strong> — config ตั้งต้นพร้อมใช้</li>
+<li>🐳 <strong><code>docker-compose.yml</code></strong> — setup พร้อม run</li>
+</ul></div>
+    </div>
+    
+    <div class="message user">
+        <div class="label">You</div>
+        <div class="bubble"><p>Structure การ return api ควรเป็นแบบไหนดี(หมายถึงreturn {success:bool,message:text,value:var})
+แนะนำเพิ่มเติมได้</p></div>
+    </div>
+    
+    <div class="message assistant">
+        <div class="label">Claude</div>
+        <div class="bubble"><p>## API Response Structure</p>
+<h3>แนะนำ Standard Format นี้ครับ</h3>
+<pre><code class="language-json">{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Transfer completed successfully&quot;,
+  &quot;data&quot;: { ... },
+  &quot;error&quot;: null,
+  &quot;timestamp&quot;: &quot;2024-01-15T10:30:00Z&quot;
+}
+</code></pre>
+<p>เพิ่ม <code>timestamp</code> และแยก <code>error</code> ออกจาก <code>message</code> ชัดเจนกว่าครับ เพราะ <code>message</code> ใช้บอก context ส่วน <code>error</code> ใช้บอกว่าผิดพลาดตรงไหน</p>
+<hr />
+<h3>ตัวอย่างทุก Case</h3>
+<p><strong>✅ Success — single object</strong></p>
+<pre><code class="language-json">{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Account retrieved successfully&quot;,
+  &quot;data&quot;: {
+    &quot;accountId&quot;: &quot;ACC-001&quot;,
+    &quot;balance&quot;: 15000.00,
+    &quot;type&quot;: &quot;SAVINGS&quot;
+  },
+  &quot;error&quot;: null,
+  &quot;timestamp&quot;: &quot;2024-01-15T10:30:00Z&quot;
+}
+</code></pre>
+<p><strong>✅ Success — list with pagination</strong></p>
+<pre><code class="language-json">{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Transactions retrieved successfully&quot;,
+  &quot;data&quot;: {
+    &quot;content&quot;: [ {...}, {...} ],
+    &quot;page&quot;: 0,
+    &quot;size&quot;: 10,
+    &quot;totalElements&quot;: 45,
+    &quot;totalPages&quot;: 5
+  },
+  &quot;error&quot;: null,
+  &quot;timestamp&quot;: &quot;2024-01-15T10:30:00Z&quot;
+}
+</code></pre>
+<p><strong>❌ Client Error (4xx)</strong></p>
+<pre><code class="language-json">{
+  &quot;success&quot;: false,
+  &quot;message&quot;: &quot;Validation failed&quot;,
+  &quot;data&quot;: null,
+  &quot;error&quot;: {
+    &quot;code&quot;: &quot;INSUFFICIENT_FUNDS&quot;,
+    &quot;details&quot;: &quot;Account balance is 500.00, required 1000.00&quot;
+  },
+  &quot;timestamp&quot;: &quot;2024-01-15T10:30:00Z&quot;
+}
+</code></pre>
+<p><strong>❌ Server Error (5xx)</strong></p>
+<pre><code class="language-json">{
+  &quot;success&quot;: false,
+  &quot;message&quot;: &quot;Internal server error&quot;,
+  &quot;data&quot;: null,
+  &quot;error&quot;: {
+    &quot;code&quot;: &quot;INTERNAL_ERROR&quot;,
+    &quot;details&quot;: &quot;An unexpected error occurred&quot;
+  },
+  &quot;timestamp&quot;: &quot;2024-01-15T10:30:00Z&quot;
+}
+</code></pre>
+<blockquote>
+<p>⚠️ <strong>5xx ห้าม expose stack trace หรือ error message จริง</strong> ออก production เด็ดขาด log เก็บไว้ใน server แต่ return แค่ generic message ครับ</p>
+</blockquote>
+<hr />
+<h3>Implementation ใน Spring Boot</h3>
+<p><strong><code>ApiResponse.java</code></strong> — ใส่ใน <code>common/response/</code></p>
+<pre><code class="language-java">@Getter
+@Builder
+public class ApiResponse&lt;T&gt; {
+
+    private final boolean success;
+    private final String message;
+    private final T data;
+    private final ErrorDetail error;
+    private final Instant timestamp;
+
+    public static &lt;T&gt; ApiResponse&lt;T&gt; success(String message, T data) {
+        return ApiResponse.&lt;T&gt;builder()
+                .success(true)
+                .message(message)
+                .data(data)
+                .error(null)
+                .timestamp(Instant.now())
+                .build();
+    }
+
+    public static &lt;T&gt; ApiResponse&lt;T&gt; error(String message, ErrorDetail error) {
+        return ApiResponse.&lt;T&gt;builder()
+                .success(false)
+                .message(message)
+                .data(null)
+                .error(error)
+                .timestamp(Instant.now())
+                .build();
+    }
+}
+</code></pre>
+<p><strong><code>ErrorDetail.java</code></strong></p>
+<pre><code class="language-java">@Getter
+@AllArgsConstructor
+public class ErrorDetail {
+    private final String code;
+    private final String details;
+}
+</code></pre>
+<p><strong>ใช้ใน Controller</strong></p>
+<pre><code class="language-java">@GetMapping(&quot;/{id}&quot;)
+public ResponseEntity&lt;ApiResponse&lt;AccountResponse&gt;&gt; getAccount(@PathVariable Long id) {
+    AccountResponse account = accountService.findById(id);
+    return ResponseEntity.ok(
+        ApiResponse.success(&quot;Account retrieved successfully&quot;, account)
+    );
+}
+</code></pre>
+<p><strong><code>GlobalExceptionHandler.java</code></strong> — จัดการ error กลางที่เดียว</p>
+<pre><code class="language-java">@RestControllerAdvice
+public class GlobalExceptionHandler {
+
+    @ExceptionHandler(ResourceNotFoundException.class)
+    public ResponseEntity&lt;ApiResponse&lt;Void&gt;&gt; handleNotFound(ResourceNotFoundException ex) {
+        return ResponseEntity.status(HttpStatus.NOT_FOUND).body(
+            ApiResponse.error(&quot;Resource not found&quot;,
+                new ErrorDetail(&quot;NOT_FOUND&quot;, ex.getMessage()))
+        );
+    }
+
+    @ExceptionHandler(InsufficientFundsException.class)
+    public ResponseEntity&lt;ApiResponse&lt;Void&gt;&gt; handleInsufficientFunds(InsufficientFundsException ex) {
+        return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(
+            ApiResponse.error(&quot;Transaction failed&quot;,
+                new ErrorDetail(&quot;INSUFFICIENT_FUNDS&quot;, ex.getMessage()))
+        );
+    }
+
+    @ExceptionHandler(Exception.class)
+    public ResponseEntity&lt;ApiResponse&lt;Void&gt;&gt; handleGeneral(Exception ex) {
+        // log จริงไว้ใน server
+        log.error(&quot;Unexpected error&quot;, ex);
+        // return แค่ generic message
+        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(
+            ApiResponse.error(&quot;Internal server error&quot;,
+                new ErrorDetail(&quot;INTERNAL_ERROR&quot;, &quot;An unexpected error occurred&quot;))
+        );
+    }
+}
+</code></pre>
+<hr />
+<h3>Error Codes ที่ควรตกลงกันทั้งทีมตั้งแต่แรก</h3>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>HTTP Status</th>
+<th>ใช้เมื่อ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>NOT_FOUND</code></td>
+<td>404</td>
+<td>หา resource ไม่เจอ</td>
+</tr>
+<tr>
+<td><code>UNAUTHORIZED</code></td>
+<td>401</td>
+<td>ยังไม่ได้ login</td>
+</tr>
+<tr>
+<td><code>FORBIDDEN</code></td>
+<td>403</td>
+<td>ไม่มีสิทธิ์</td>
+</tr>
+<tr>
+<td><code>INSUFFICIENT_FUNDS</code></td>
+<td>400</td>
+<td>เงินไม่พอ</td>
+</tr>
+<tr>
+<td><code>VALIDATION_ERROR</code></td>
+<td>400</td>
+<td>ข้อมูลที่ส่งมาไม่ถูกต้อง</td>
+</tr>
+<tr>
+<td><code>DUPLICATE_RESOURCE</code></td>
+<td>409</td>
+<td>email ซ้ำ เป็นต้น</td>
+</tr>
+<tr>
+<td><code>INTERNAL_ERROR</code></td>
+<td>500</td>
+<td>server พัง</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>ตกลง error code เหล่านี้แล้วใส่ไว้ใน Swagger ด้วย Frontend จะได้ handle error แต่ละ case ได้ถูกต้องครับ</p>
+</blockquote>
+<hr />
+<p>อยากให้ช่วยทำต่อไหมครับ?
+- 🗄️ <strong>DB Schema</strong> — ออกแบบ table ทั้งหมด
+- 📋 <strong>API Endpoint List</strong> — รายการ endpoint พร้อม request/response ตัวอย่าง
+- 🐳 <strong>Docker Compose</strong> — setup พร้อม run</p></div>
+    </div>
+    
+</div>
+</body>
+</html>
